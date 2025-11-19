@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Développeur Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">CALVIN<span>-</span>NOUBISSI</h2>
+            <ul>
+                <li><a href="#hero">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section id="hero" class="hero">
+        <div>
+            <h1>Je suis <span class="accent">CALVIN</span>, développeur passionné par le web,le mobile et l'administration systeme&nbsp;!</h1>
+            <button class="btn-primary"><a href="#projects" style="color: white;text-decoration: none;">mes projets</a></button>
+        </div>
+        <img src="images/jordel.jpg" alt="hero image" width="260px;">
+    </section>
+
+    <!-- About -->
+        <h1 style="margin-left: 150px;color: aqua;">A PROPOS</h1>
+    <section id="about" class="about">
+        <div class="about-content">
+            <p style="font-size: 25px;">
+                Je m'appelle <strong>Calvin Teubissi</strong>, étudiant en genie logiciel passionné par la création
+                de sites modernes. Je recherche constamment à améliorer mes compétences en JAVA, PYTHON et JavaScript.
+            </p>
+
+            <button class="btn-secondary">Télécharger mon CV</button>
+        </div>
+
+        <div class="about-photo">
+            <img src="images/calvin.jpg" alt="photo profil">
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects">
+        <h2 class="section-title">Mes Projets</h2>
+
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="images/Capture d’écran 2025-11-19 114719.png" alt="photo 1">
+                <h3>application web de gestion des commandes</h3>
+                <p>#html #css #js #php</p>
+                <button class="btn-primary">Voir</button>
+            </div>
+
+            <div class="project-card">
+                <img src="images/Capture d’écran 2025-11-19 160702.png" alt="photo 2">
+                <h3>application web de mise en relation prestataire client</h3>
+                <p>#js #html #css #php</p>
+                <button class="btn-primary">Voir</button>
+            </div>
+
+            <div class="project-card">
+                <img src="images/Capture d’écran 2025-02-10 100802.png" alt="photo 3">
+                <h3>application de gestion des patients</h3>
+                <p> #html #css #js #php</p>
+                <button class="btn-primary">Voir</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills">
+        <h2 class="section-title">Mes Compétences</h2>
+
+        <div class="skills-grid">
+
+            <!-- Soft skills -->
+            <div class="skills-box">
+                <h3>Soft Skills</h3>
+
+                <p>Gestion de projet</p>
+                <div class="skill-bar"><span style="--level:85%"></span></div>
+
+                <p>Résolution de problème</p>
+                <div class="skill-bar"><span style="--level:90%"></span></div>
+
+                <p>Adaptabilité</p>
+                <div class="skill-bar"><span style="--level:95%"></span></div>
+            </div>
+
+            <!-- Hard skills -->
+            <div class="skills-box">
+                <h3>Hard Skills</h3>
+
+                <p>HTML</p>
+                <div class="skill-bar"><span style="--level:95%"></span></div>
+
+                <p>CSS</p>
+                <div class="skill-bar"><span style="--level:80%"></span></div>
+
+                <p>JavaScript</p>
+                <div class="skill-bar"><span style="--level:60%"></span></div>
+
+                <p>PHP</p>
+                <div class="skill-bar"><span style="--level:70%"></span></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Un projet en tête ?</h2>
+        <p class="subtitle">Contactez-moi sans hésiter</p>
+
+        <form class="contact-form">
+            <input type="text" placeholder="Votre prénom">
+            <input type="text" placeholder="Votre nom">
+            <input type="text" placeholder="Votre sujet">
+            <textarea placeholder="Votre message ici..."></textarea>
+             <button class="btn-primary">Envoyer</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Designed by calvin • 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>    
